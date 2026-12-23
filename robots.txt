@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://lelouch865.github.io/Popov_LR14_site/robots.txt
+Sitemap: https://lelouch865.github.io/Popov_LR14_site/sitemap.xml
